@@ -1,2 +1,3 @@
 - [rafael-piovesan/go-rocket-ride](https://github.com/rafael-piovesan/go-rocket-ride/blob/main/.golangci.yaml)
 - [Intellij/Goland Linter Inspection Plugin](https://github.com/xxpxxxxp/intellij-plugin-golangci-lint)
+- [Linter Editor Integration](https://golangci-lint.run/usage/integrations/#goland)
