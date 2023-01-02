@@ -1,1 +1,2 @@
 - [rafael-piovesan/go-rocket-ride](https://github.com/rafael-piovesan/go-rocket-ride/blob/main/.golangci.yaml)
+- [Go Linter](https://plugins.jetbrains.com/plugin/12496-go-linter)
