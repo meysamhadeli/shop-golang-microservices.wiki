@@ -1,0 +1,1 @@
+- [rafael-piovesan/go-rocket-ride](https://github.com/rafael-piovesan/go-rocket-ride/blob/main/.golangci.yaml)
