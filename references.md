@@ -1,1 +1,2 @@
-[wesionaryTEAM/go_clean_architecture](https://github.com/wesionaryTEAM/go_clean_architecture)
+- [wesionaryTEAM/go_clean_architecture](https://github.com/wesionaryTEAM/go_clean_architecture)
+- [go-rocket-ride](https://github.com/rafael-piovesan/go-rocket-ride)
