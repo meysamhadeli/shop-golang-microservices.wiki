@@ -1,1 +1,1 @@
-[thangchung/go-coffeeshop](https://github.com/thangchung/go-coffeeshop)
+- [thangchung/go-coffeeshop](https://github.com/thangchung/go-coffeeshop)
